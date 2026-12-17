@@ -44,7 +44,7 @@ const allCertificates: Certificate[] = [
     image: aiml2,
     credentialId: "rzcnlekbm",
     category: "Artificial Intelligence",
-    color: "from-blue-600 to-cyan-500",
+    color: "from-blue-600 to-orange-500",
     icon: <Sparkle className="h-5 w-5" />,
     achievements: [
       "Advanced Machine Learning Concepts",
@@ -60,7 +60,7 @@ const allCertificates: Certificate[] = [
     date: "Jan 2025",
     image: codefest,
     category: "Competitive Programming",
-    color: "from-purple-600 to-pink-500",
+    color: "from-orange-600 to-amber-500",
     icon: <Trophy className="h-5 w-5" />,
     achievements: [
       "National Level Competition Finalist",
@@ -76,7 +76,7 @@ const allCertificates: Certificate[] = [
     date: "2025",
     image: adaptic,
     category: "Hackathon & Challenges",
-    color: "from-indigo-600 to-purple-500",
+    color: "from-blue-600 to-orange-500",
     icon: <Award className="h-5 w-5" />,
     achievements: [
       "Team Collaboration (Team Nybble)",
@@ -93,7 +93,7 @@ const allCertificates: Certificate[] = [
     image: prompt,
     credentialId: "GPXXOTGVEN",
     category: "Artificial Intelligence",
-    color: "from-purple-600 to-indigo-500",
+    color: "from-orange-600 to-blue-500",
     icon: <Terminal className="h-5 w-5" />,
     achievements: [
       "Effective Prompt Design Principles",
@@ -109,7 +109,7 @@ const allCertificates: Certificate[] = [
     date: "Jan 2026",
     image: aiml1,
     category: "Artificial Intelligence",
-    color: "from-blue-500 to-cyan-400",
+    color: "from-blue-500 to-orange-400",
     icon: <Sparkle className="h-5 w-5" />,
     achievements: [
       "Machine Learning Fundamentals",
@@ -125,7 +125,7 @@ const allCertificates: Certificate[] = [
     date: "Oct 2024",
     image: hackathon,
     category: "Hackathon",
-    color: "from-rose-600 to-pink-500",
+    color: "from-orange-600 to-amber-500",
     icon: <Users className="h-5 w-5" />,
     achievements: [
       "24-hour Time Constraint",
@@ -141,7 +141,7 @@ const allCertificates: Certificate[] = [
     date: "2025",
     image: uiux,
     category: "Design Excellence",
-    color: "from-green-600 to-emerald-500",
+    color: "from-blue-600 to-orange-500",
     icon: <Star className="h-5 w-5" />,
     achievements: [
       "User-Centered Design Methodology",
@@ -157,7 +157,7 @@ const allCertificates: Certificate[] = [
     date: "13 December 2025",
     image: vertex,
     category: "Workshop & Hands-on Training",
-    color: "from-blue-600 to-cyan-500",
+    color: "from-blue-600 to-orange-500",
     icon: <Bot className="h-5 w-5" />,
     achievements: [
       "Hands-on with Arduino & Sensors",
@@ -173,7 +173,7 @@ const allCertificates: Certificate[] = [
     date: "19 May - 20 October, 2025",
     image: ballerina,
     category: "Hackathon & Challenges",
-    color: "from-green-600 to-emerald-500",
+    color: "from-blue-600 to-orange-500",
     icon: <Code className="h-5 w-5" />,
     achievements: [
       "Coding & Problem-solving",
@@ -200,13 +200,13 @@ export function CertificatesPage() {
 
 
   return (
-    <div className="relative min-h-screen bg-slate-950 text-white selection:bg-cyan-500/30 selection:text-cyan-100">
+    <div className="relative min-h-screen bg-slate-950 text-white selection:bg-orange-500/30 selection:text-orange-100">
       {/* Fixed ambient glassmorphism backdrop */}
       <div className="fixed inset-0 pointer-events-none overflow-hidden z-0">
         <div className="absolute -top-32 -left-24 w-[32rem] h-[32rem] bg-blue-600/25 rounded-full blur-3xl animate-pulse" />
-        <div className="absolute top-1/4 -right-24 w-[30rem] h-[30rem] bg-purple-600/20 rounded-full blur-3xl animate-pulse" style={{ animationDelay: "1.2s" }} />
-        <div className="absolute top-2/3 left-1/4 w-[28rem] h-[28rem] bg-cyan-500/20 rounded-full blur-3xl animate-pulse" style={{ animationDelay: "2.4s" }} />
-        <div className="absolute -bottom-32 right-1/4 w-[32rem] h-[32rem] bg-indigo-600/25 rounded-full blur-3xl animate-pulse" style={{ animationDelay: "1.8s" }} />
+        <div className="absolute top-1/4 -right-24 w-[30rem] h-[30rem] bg-orange-600/20 rounded-full blur-3xl animate-pulse" style={{ animationDelay: "1.2s" }} />
+        <div className="absolute top-2/3 left-1/4 w-[28rem] h-[28rem] bg-orange-500/20 rounded-full blur-3xl animate-pulse" style={{ animationDelay: "2.4s" }} />
+        <div className="absolute -bottom-32 right-1/4 w-[32rem] h-[32rem] bg-blue-600/25 rounded-full blur-3xl animate-pulse" style={{ animationDelay: "1.8s" }} />
         <div className="absolute inset-0 bg-[linear-gradient(rgba(255,255,255,0.03)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,0.03)_1px,transparent_1px)] bg-[size:72px_72px]" />
       </div>
 
@@ -241,7 +241,7 @@ export function CertificatesPage() {
             transition={{ duration: 0.6 }}
             className="text-center mb-16"
           >
-            <h1 className="text-3xl md:text-5xl font-bold bg-gradient-to-r from-white via-blue-100 to-cyan-200 bg-clip-text text-transparent mb-4">
+            <h1 className="text-3xl md:text-5xl font-bold bg-gradient-to-r from-white via-blue-100 to-orange-200 bg-clip-text text-transparent mb-4">
               Professional Certifications & Achievements
             </h1>
             <p className="text-lg text-slate-300 max-w-3xl mx-auto mb-8">
@@ -254,7 +254,7 @@ export function CertificatesPage() {
                 <Badge
                   key={category}
                   variant="outline"
-                  className="glass-badge px-4 py-1.5 text-sm text-cyan-200 hover:bg-blue-500/20 hover:border-cyan-400/50 transition-colors"
+                  className="glass-badge px-4 py-1.5 text-sm text-orange-200 hover:bg-blue-500/20 hover:border-orange-400/50 transition-colors"
                 >
                   {category}
                 </Badge>
@@ -315,7 +315,7 @@ export function CertificatesPage() {
                       {cert.credentialId && (
                         <div className="mt-2">
                           <div className="text-xs text-slate-400 mb-1">Credential ID</div>
-                          <div className="text-xs font-mono text-cyan-200 glass-subcard px-2 py-1 rounded-md inline-block">
+                          <div className="text-xs font-mono text-orange-200 glass-subcard px-2 py-1 rounded-md inline-block">
                             {cert.credentialId}
                           </div>
                         </div>
@@ -349,9 +349,9 @@ export function CertificatesPage() {
                     <div className="pt-4 border-t border-white/10">
                       <Button
                         onClick={() => window.open(cert.image, '_blank')}
-                        className="w-full glass-subcard hover:bg-white/15 hover:border-cyan-400/50 text-white transition-all group/btn"
+                        className="w-full glass-subcard hover:bg-white/15 hover:border-orange-400/50 text-white transition-all group/btn"
                       >
-                        <ExternalLink className="h-4 w-4 mr-2 text-cyan-300 group-hover/btn:translate-x-1 transition-transform" />
+                        <ExternalLink className="h-4 w-4 mr-2 text-orange-300 group-hover/btn:translate-x-1 transition-transform" />
                         View Certificate
                       </Button>
                     </div>
@@ -370,7 +370,7 @@ export function CertificatesPage() {
           >
             <Card className="p-8 bg-transparent glass-panel glass-panel-hover text-white rounded-3xl">
               <div className="flex flex-col sm:flex-row items-start gap-4">
-                <div className="bg-gradient-to-r from-blue-500/80 to-cyan-500/80 backdrop-blur-md border border-white/25 p-3 rounded-xl shadow-lg shrink-0">
+                <div className="bg-gradient-to-r from-blue-500/80 to-orange-500/80 backdrop-blur-md border border-white/25 p-3 rounded-xl shadow-lg shrink-0">
                   <Lightbulb className="h-8 w-8 text-white" />
                 </div>
                 <div>
@@ -382,13 +382,13 @@ export function CertificatesPage() {
                     technologies and applying them to solve real-world problems.
                   </p>
                   <div className="flex flex-wrap gap-2">
-                    <Badge className="glass-badge text-cyan-200">
+                    <Badge className="glass-badge text-orange-200">
                       {totalCertificates} Achievements
                     </Badge>
-                    <Badge className="glass-badge text-purple-200">
+                    <Badge className="glass-badge text-orange-200">
                       {totalCategories} Skill Domains
                     </Badge>
-                    <Badge className="glass-badge text-emerald-200">
+                    <Badge className="glass-badge text-blue-200">
                       Ongoing Learning
                     </Badge>
                   </div>
@@ -401,7 +401,7 @@ export function CertificatesPage() {
           <Button
             onClick={() => navigate('/')}
             variant="outline"
-            className="glass-subcard text-slate-200 hover:bg-white/15 hover:text-white hover:border-cyan-400/50"
+            className="glass-subcard text-slate-200 hover:bg-white/15 hover:text-white hover:border-orange-400/50"
           >
             Back to Home
           </Button>
@@ -411,7 +411,7 @@ export function CertificatesPage() {
       {/* Floating Action Button */}
       <button
         onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
-        className="fixed bottom-8 right-8 bg-gradient-to-r from-blue-600/90 to-cyan-600/90 backdrop-blur-md border border-white/25 text-white p-3 rounded-full shadow-lg hover:shadow-cyan-500/30 transition-all hover:scale-110 z-50"
+        className="fixed bottom-8 right-8 bg-gradient-to-r from-blue-600/90 to-orange-600/90 backdrop-blur-md border border-white/25 text-white p-3 rounded-full shadow-lg hover:shadow-orange-500/30 transition-all hover:scale-110 z-50"
       >
         <ArrowLeft className="h-5 w-5 rotate-90" />
       </button>

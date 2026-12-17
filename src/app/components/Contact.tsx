@@ -9,7 +9,7 @@ export function Contact() {
       {/* Local Contact Accent Orbs */}
       <div className="absolute inset-0 opacity-30 pointer-events-none">
         <div className="absolute top-10 left-10 w-96 h-96 bg-blue-500/40 rounded-full filter blur-3xl animate-pulse"></div>
-        <div className="absolute bottom-10 right-10 w-96 h-96 bg-purple-500/40 rounded-full filter blur-3xl animate-pulse" style={{ animationDelay: '1s' }}></div>
+        <div className="absolute bottom-10 right-10 w-96 h-96 bg-orange-500/40 rounded-full filter blur-3xl animate-pulse" style={{ animationDelay: '1s' }}></div>
       </div>
 
       <div className="max-w-6xl mx-auto relative z-10">
@@ -20,10 +20,10 @@ export function Contact() {
           transition={{ duration: 0.6 }}
           className="text-center mb-16"
         >
-          <h2 className="text-5xl mb-4 bg-gradient-to-r from-white via-blue-200 to-cyan-200 bg-clip-text text-transparent">
+          <h2 className="text-5xl mb-4 bg-gradient-to-r from-white via-blue-200 to-orange-200 bg-clip-text text-transparent">
             Get In Touch
           </h2>
-          <div className="h-1 w-24 bg-gradient-to-r from-blue-500 to-cyan-500 mx-auto mb-6 rounded-full"></div>
+          <div className="h-1 w-24 bg-gradient-to-r from-blue-500 to-orange-500 mx-auto mb-6 rounded-full"></div>
           <p className="text-xl text-slate-300 max-w-2xl mx-auto">
             I'm actively seeking internship opportunities and open to collaborations. 
             Let's build something amazing together!
@@ -37,7 +37,7 @@ export function Contact() {
               title: "Email",
               content: "himashavalantina55@gmail.com",
               link: "mailto:himashavalantina55@gmail.com",
-              color: "from-blue-600 to-cyan-600",
+              color: "from-blue-600 to-orange-600",
               delay: 0,
             },
             {
@@ -45,7 +45,7 @@ export function Contact() {
               title: "LinkedIn",
               content: "himasha-valantina",
               link: "https://linkedin.com/in/himasha-valantina-798a9833b",
-              color: "from-purple-600 to-pink-600",
+              color: "from-orange-600 to-amber-600",
               delay: 0.1,
             },
             {
@@ -53,7 +53,7 @@ export function Contact() {
               title: "GitHub",
               content: "himashavalantina",
               link: "https://github.com/himashavalantina",
-              color: "from-cyan-600 to-blue-600",
+              color: "from-orange-600 to-blue-600",
               delay: 0.2,
             },
           ].map((contact) => (
@@ -97,15 +97,15 @@ export function Contact() {
           <Card className="p-10 bg-transparent glass-panel glass-panel-hover text-white rounded-3xl max-w-2xl mx-auto">
             <p className="text-slate-200 mb-6 text-lg leading-relaxed">
               Feel free to reach out for <span className="text-blue-400 font-semibold">internships</span>, 
-              <span className="text-purple-400 font-semibold"> collaborations</span>, or just to 
-              <span className="text-cyan-400 font-semibold"> connect</span>!
+              <span className="text-orange-400 font-semibold"> collaborations</span>, or just to 
+              <span className="text-orange-400 font-semibold"> connect</span>!
             </p>
             <motion.a
               href="mailto:himashavalantina55@gmail.com"
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.95 }}
             >
-              <Button size="lg" className="bg-gradient-to-r from-blue-600 via-blue-500 to-cyan-500 hover:from-blue-700 hover:via-blue-600 hover:to-cyan-600 text-white px-10 py-6 text-lg shadow-lg hover:shadow-blue-500/50 transition-all">
+              <Button size="lg" className="bg-gradient-to-r from-blue-600 via-blue-500 to-orange-500 hover:from-blue-700 hover:via-blue-600 hover:to-orange-600 text-white px-10 py-6 text-lg shadow-lg hover:shadow-blue-500/50 transition-all">
                 <Send className="mr-2 h-5 w-5" />
                 Send a Message
               </Button>

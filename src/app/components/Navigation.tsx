@@ -34,7 +34,7 @@ export function Navigation() {
         <div className="flex items-center justify-between">
           <motion.button
             onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
-            className="text-2xl bg-gradient-to-r from-blue-400 via-cyan-400 to-purple-400 bg-clip-text text-transparent hover:from-blue-300 hover:via-cyan-300 hover:to-purple-300 transition-all"
+            className="text-2xl bg-gradient-to-r from-blue-400 via-orange-400 to-orange-400 bg-clip-text text-transparent hover:from-blue-300 hover:via-orange-300 hover:to-orange-300 transition-all"
             whileHover={{ scale: 1.05 }}
             whileTap={{ scale: 0.95 }}
           >
@@ -54,7 +54,7 @@ export function Navigation() {
                 whileHover={{ scale: 1.05 }}
               >
                 {item.label}
-                <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-gradient-to-r from-blue-500 to-cyan-500 group-hover:w-full transition-all duration-300"></span>
+                <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-gradient-to-r from-blue-500 to-orange-500 group-hover:w-full transition-all duration-300"></span>
               </motion.button>
             ))}
           </div>

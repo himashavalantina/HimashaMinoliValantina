@@ -11,8 +11,8 @@ export function Hero() {
       {/* Local Hero Accent Orbs */}
       <div className="absolute inset-0 opacity-40 pointer-events-none">
         <div className="absolute top-16 left-10 w-80 h-80 bg-blue-500/40 rounded-full filter blur-3xl animate-pulse"></div>
-        <div className="absolute bottom-16 right-10 w-80 h-80 bg-purple-500/40 rounded-full filter blur-3xl animate-pulse" style={{ animationDelay: '1s' }}></div>
-        <div className="absolute top-1/2 left-1/2 w-72 h-72 bg-cyan-500/30 rounded-full filter blur-3xl animate-pulse" style={{ animationDelay: '2s' }}></div>
+        <div className="absolute bottom-16 right-10 w-80 h-80 bg-orange-500/40 rounded-full filter blur-3xl animate-pulse" style={{ animationDelay: '1s' }}></div>
+        <div className="absolute top-1/2 left-1/2 w-72 h-72 bg-orange-500/30 rounded-full filter blur-3xl animate-pulse" style={{ animationDelay: '2s' }}></div>
       </div>
 
       <div className="max-w-6xl mx-auto relative z-10">
@@ -26,7 +26,7 @@ export function Hero() {
               className="flex justify-center md:justify-end order-1 md:order-2"
             >
               <div className="relative group p-2.5 rounded-full glass-panel">
-                <div className="absolute inset-0 bg-gradient-to-r from-blue-500 via-purple-500 to-cyan-500 rounded-full blur-2xl opacity-45 group-hover:opacity-70 transition-opacity duration-500"></div>
+                <div className="absolute inset-0 bg-gradient-to-r from-blue-500 via-orange-500 to-orange-500 rounded-full blur-2xl opacity-45 group-hover:opacity-70 transition-opacity duration-500"></div>
                 <img
                   src={profileImage}
                   alt="Himasha Valantina"
@@ -47,22 +47,22 @@ export function Hero() {
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.8, delay: 0.4 }}
               >
-                <span className="glass-badge inline-block px-4 py-1.5 rounded-full text-cyan-200 mb-5 text-sm tracking-wider uppercase">
+                <span className="glass-badge inline-block px-4 py-1.5 rounded-full text-orange-200 mb-5 text-sm tracking-wider uppercase">
                   Welcome to my portfolio
                 </span>
-                <h1 className="text-5xl md:text-7xl mb-4 bg-gradient-to-r from-white via-blue-100 to-cyan-200 bg-clip-text text-transparent font-bold leading-tight">
+                <h1 className="text-5xl md:text-7xl mb-4 bg-gradient-to-r from-white via-blue-100 to-orange-200 bg-clip-text text-transparent font-bold leading-tight">
                   Himasha Valantina
                 </h1>
                 <div className="flex items-center gap-3 justify-center md:justify-start mb-6">
-                  <div className="h-1 w-12 bg-gradient-to-r from-blue-400 to-cyan-400 rounded-full"></div>
+                  <div className="h-1 w-12 bg-gradient-to-r from-blue-400 to-orange-400 rounded-full"></div>
                   <p className="text-xl md:text-2xl text-blue-200">
                     Computer Science Student
                   </p>
                 </div>
                 <p className="text-lg text-slate-200/90 mb-8 leading-relaxed max-w-lg mx-auto md:mx-0">
                   Undergraduate at <span className="text-blue-300 font-semibold">SLIIT</span> | Passionate about
-                  <span className="text-cyan-300 font-semibold"> AI/ML Engineering</span>,
-                  <span className="text-purple-300 font-semibold"> FullStack Software Development</span> &
+                  <span className="text-orange-300 font-semibold"> AI/ML Engineering</span>,
+                  <span className="text-orange-300 font-semibold"> FullStack Software Development</span> &
                   <span className="text-blue-300 font-semibold"> Innovation</span>
                 </p>
               </motion.div>
@@ -80,8 +80,8 @@ export function Hero() {
                   rel="noopener noreferrer"
                   className="group"
                 >
-                  <Button variant="outline" size="icon" className="glass-subcard text-white hover:bg-white/20 hover:border-cyan-400/60 transition-all duration-300 hover:scale-110">
-                    <Github className="h-5 w-5 group-hover:text-cyan-300 transition-colors" />
+                  <Button variant="outline" size="icon" className="glass-subcard text-white hover:bg-white/20 hover:border-orange-400/60 transition-all duration-300 hover:scale-110">
+                    <Github className="h-5 w-5 group-hover:text-orange-300 transition-colors" />
                   </Button>
                 </a>
                 <a
@@ -90,16 +90,16 @@ export function Hero() {
                   rel="noopener noreferrer"
                   className="group"
                 >
-                  <Button variant="outline" size="icon" className="glass-subcard text-white hover:bg-white/20 hover:border-cyan-400/60 transition-all duration-300 hover:scale-110">
-                    <Linkedin className="h-5 w-5 group-hover:text-cyan-300 transition-colors" />
+                  <Button variant="outline" size="icon" className="glass-subcard text-white hover:bg-white/20 hover:border-orange-400/60 transition-all duration-300 hover:scale-110">
+                    <Linkedin className="h-5 w-5 group-hover:text-orange-300 transition-colors" />
                   </Button>
                 </a>
                 <a
                   href="mailto:himashavalantina55@gmail.com"
                   className="group"
                 >
-                  <Button variant="outline" size="icon" className="glass-subcard text-white hover:bg-white/20 hover:border-cyan-400/60 transition-all duration-300 hover:scale-110">
-                    <Mail className="h-5 w-5 group-hover:text-cyan-300 transition-colors" />
+                  <Button variant="outline" size="icon" className="glass-subcard text-white hover:bg-white/20 hover:border-orange-400/60 transition-all duration-300 hover:scale-110">
+                    <Mail className="h-5 w-5 group-hover:text-orange-300 transition-colors" />
                   </Button>
                 </a>
               </motion.div>
@@ -110,7 +110,7 @@ export function Hero() {
                 transition={{ duration: 0.8, delay: 0.8 }}
               >
                 <a href={cvFile} download="Valantina M M H M.pdf">
-                  <Button className="bg-gradient-to-r from-blue-600/90 via-blue-500/90 to-cyan-500/90 hover:from-blue-500 hover:via-blue-400 hover:to-cyan-400 text-white px-8 py-6 text-lg border border-white/25 backdrop-blur-md shadow-[0_8px_30px_rgba(59,130,246,0.35),inset_0_1px_0_rgba(255,255,255,0.3)] transition-all duration-300 hover:scale-105">
+                  <Button className="bg-gradient-to-r from-blue-600/90 via-blue-500/90 to-orange-500/90 hover:from-blue-500 hover:via-blue-400 hover:to-orange-400 text-white px-8 py-6 text-lg border border-white/25 backdrop-blur-md shadow-[0_8px_30px_rgba(59,130,246,0.35),inset_0_1px_0_rgba(255,255,255,0.3)] transition-all duration-300 hover:scale-105">
                     <Download className="mr-2 h-5 w-5" />
                     Download Resume
                   </Button>

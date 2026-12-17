@@ -13,13 +13,13 @@ import { CertificatesPage } from "./components/CertificatesPage"; // Make sure t
 // Portfolio Page Component (your main page)
 function PortfolioPage() {
   return (
-    <div className="relative min-h-screen bg-slate-950 text-white selection:bg-cyan-500/30 selection:text-cyan-100">
+    <div className="relative min-h-screen bg-slate-950 text-white selection:bg-orange-500/30 selection:text-orange-100">
       {/* Fixed ambient glassmorphism backdrop */}
       <div className="fixed inset-0 pointer-events-none overflow-hidden z-0">
         <div className="absolute -top-32 -left-24 w-[32rem] h-[32rem] bg-blue-600/25 rounded-full blur-3xl animate-pulse" />
-        <div className="absolute top-1/4 -right-24 w-[30rem] h-[30rem] bg-purple-600/20 rounded-full blur-3xl animate-pulse" style={{ animationDelay: "1.2s" }} />
-        <div className="absolute top-2/3 left-1/4 w-[28rem] h-[28rem] bg-cyan-500/20 rounded-full blur-3xl animate-pulse" style={{ animationDelay: "2.4s" }} />
-        <div className="absolute -bottom-32 right-1/4 w-[32rem] h-[32rem] bg-indigo-600/25 rounded-full blur-3xl animate-pulse" style={{ animationDelay: "1.8s" }} />
+        <div className="absolute top-1/4 -right-24 w-[30rem] h-[30rem] bg-orange-600/20 rounded-full blur-3xl animate-pulse" style={{ animationDelay: "1.2s" }} />
+        <div className="absolute top-2/3 left-1/4 w-[28rem] h-[28rem] bg-orange-500/20 rounded-full blur-3xl animate-pulse" style={{ animationDelay: "2.4s" }} />
+        <div className="absolute -bottom-32 right-1/4 w-[32rem] h-[32rem] bg-blue-600/25 rounded-full blur-3xl animate-pulse" style={{ animationDelay: "1.8s" }} />
         <div className="absolute inset-0 bg-[linear-gradient(rgba(255,255,255,0.03)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,0.03)_1px,transparent_1px)] bg-[size:72px_72px]" />
       </div>
 

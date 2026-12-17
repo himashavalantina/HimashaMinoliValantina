@@ -19,7 +19,7 @@ const experiences: ExperienceItem[] = [
     title: "Quality Assurance Intern",
     subtitle: "Flex Unit, BOC Head Office",
     dates: "Nov 2026 – May 2027 · Colombo, Sri Lanka",
-    accentGradient: "from-blue-400 via-cyan-400 to-purple-400",
+    accentGradient: "from-blue-400 via-orange-400 to-orange-400",
   },
   {
     title: "Freelance Java Backend Developer",
@@ -41,7 +41,7 @@ const experiences: ExperienceItem[] = [
       "Microsoft Graph API",
       "SharePoint Online",
     ],
-    accentGradient: "from-purple-400 via-blue-400 to-cyan-400",
+    accentGradient: "from-orange-400 via-blue-400 to-orange-400",
   },
 ]
 
@@ -49,8 +49,8 @@ export function Experience() {
   return (
     <section id="experience" className="py-24 px-6 relative overflow-hidden">
       {/* Background decoration */}
-      <div className="absolute top-12 left-0 w-96 h-96 bg-purple-500/20 rounded-full filter blur-3xl pointer-events-none"></div>
-      <div className="absolute bottom-12 right-0 w-96 h-96 bg-cyan-500/20 rounded-full filter blur-3xl pointer-events-none"></div>
+      <div className="absolute top-12 left-0 w-96 h-96 bg-orange-500/20 rounded-full filter blur-3xl pointer-events-none"></div>
+      <div className="absolute bottom-12 right-0 w-96 h-96 bg-orange-500/20 rounded-full filter blur-3xl pointer-events-none"></div>
 
       <div className="max-w-7xl mx-auto relative z-10">
         <motion.div
@@ -60,14 +60,14 @@ export function Experience() {
           transition={{ duration: 0.6 }}
         >
           <div className="flex items-center gap-3 mb-4">
-            <div className="bg-gradient-to-r from-purple-500/80 to-cyan-500/80 backdrop-blur-md border border-white/25 p-2.5 rounded-xl shadow-lg shadow-purple-500/20">
+            <div className="bg-gradient-to-r from-orange-500/80 to-blue-500/80 backdrop-blur-md border border-white/25 p-2.5 rounded-xl shadow-lg shadow-orange-500/20">
               <Briefcase className="h-6 w-6 text-white" />
             </div>
-            <h2 className="text-4xl md:text-5xl font-bold bg-gradient-to-r from-white via-blue-100 to-cyan-200 bg-clip-text text-transparent">
+            <h2 className="text-4xl md:text-5xl font-bold bg-gradient-to-r from-white via-blue-100 to-orange-200 bg-clip-text text-transparent">
               Experience
             </h2>
           </div>
-          <div className="h-1 w-24 bg-gradient-to-r from-purple-400 to-cyan-400 mb-12 rounded-full"></div>
+          <div className="h-1 w-24 bg-gradient-to-r from-orange-400 to-blue-400 mb-12 rounded-full"></div>
         </motion.div>
 
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 items-stretch">
@@ -82,14 +82,14 @@ export function Experience() {
             >
               <Card className="p-6 md:p-8 bg-transparent glass-panel glass-panel-hover text-white rounded-2xl group relative overflow-hidden flex flex-col h-full">
                 <div className={`absolute top-0 left-0 w-full h-1 bg-gradient-to-r ${exp.accentGradient} opacity-80`}></div>
-                <div className="absolute -top-20 -right-20 w-40 h-40 bg-gradient-to-br from-blue-500/20 to-purple-500/20 rounded-full blur-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                <div className="absolute -top-20 -right-20 w-40 h-40 bg-gradient-to-br from-blue-500/20 to-orange-500/20 rounded-full blur-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
 
                 <div className="relative z-10 flex flex-col flex-1">
                   <div className="mb-4">
                     <h3 className="text-2xl font-bold text-white mb-1.5">
                       {exp.title}
                     </h3>
-                    <p className="text-base text-cyan-300 font-medium">
+                    <p className="text-base text-orange-300 font-medium">
                       {exp.subtitle}
                     </p>
                   </div>
@@ -101,7 +101,7 @@ export function Experience() {
                           variant="outline"
                           className="glass-badge text-slate-200 text-xs px-3 py-1 flex items-center gap-1.5"
                         >
-                          <Calendar className="h-3.5 w-3.5 text-cyan-300" />
+                          <Calendar className="h-3.5 w-3.5 text-orange-300" />
                           {exp.dates}
                         </Badge>
                       )}
@@ -131,7 +131,7 @@ export function Experience() {
                       <ul className="space-y-2.5">
                         {exp.contributions.map((item) => (
                           <li key={item} className="flex items-start gap-2.5 text-sm text-slate-300 leading-relaxed">
-                            <span className="h-1.5 w-1.5 rounded-full bg-gradient-to-r from-cyan-400 to-blue-400 mt-2 shrink-0"></span>
+                            <span className="h-1.5 w-1.5 rounded-full bg-gradient-to-r from-orange-400 to-blue-400 mt-2 shrink-0"></span>
                             <span>{item}</span>
                           </li>
                         ))}
@@ -149,7 +149,7 @@ export function Experience() {
                           <Badge
                             key={tag}
                             variant="secondary"
-                            className="glass-badge text-cyan-200 text-xs hover:bg-cyan-500/20 hover:border-cyan-400/40 transition-colors"
+                            className="glass-badge text-orange-200 text-xs hover:bg-orange-500/20 hover:border-orange-400/40 transition-colors"
                           >
                             {tag}
                           </Badge>

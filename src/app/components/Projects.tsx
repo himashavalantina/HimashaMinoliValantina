@@ -103,7 +103,7 @@ export function Projects() {
   return (
     <section id="projects" className="py-24 px-6 relative overflow-hidden">
       {/* Background decoration */}
-      <div className="absolute top-0 right-0 w-96 h-96 bg-cyan-500/20 rounded-full filter blur-3xl pointer-events-none"></div>
+      <div className="absolute top-0 right-0 w-96 h-96 bg-orange-500/20 rounded-full filter blur-3xl pointer-events-none"></div>
 
       <div className="max-w-7xl mx-auto relative z-10">
         <motion.div
@@ -113,14 +113,14 @@ export function Projects() {
           transition={{ duration: 0.6 }}
         >
           <div className="flex items-center gap-3 mb-4">
-            <div className="bg-gradient-to-r from-blue-500/80 to-cyan-500/80 backdrop-blur-md border border-white/25 p-2.5 rounded-xl shadow-lg shadow-blue-500/20">
+            <div className="bg-gradient-to-r from-blue-500/80 to-orange-500/80 backdrop-blur-md border border-white/25 p-2.5 rounded-xl shadow-lg shadow-blue-500/20">
               <FolderGit2 className="h-6 w-6 text-white" />
             </div>
-            <h2 className="text-4xl md:text-5xl font-bold bg-gradient-to-r from-white via-blue-100 to-cyan-200 bg-clip-text text-transparent">
+            <h2 className="text-4xl md:text-5xl font-bold bg-gradient-to-r from-white via-blue-100 to-orange-200 bg-clip-text text-transparent">
               Featured Projects
             </h2>
           </div>
-          <div className="h-1 w-24 bg-gradient-to-r from-blue-400 to-cyan-400 mb-12 rounded-full"></div>
+          <div className="h-1 w-24 bg-gradient-to-r from-blue-400 to-orange-400 mb-12 rounded-full"></div>
         </motion.div>
 
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
@@ -178,7 +178,7 @@ export function Projects() {
                         <Badge
                           key={tech}
                           variant="secondary"
-                          className="glass-badge text-cyan-200 text-xs hover:bg-cyan-500/20 hover:border-cyan-400/40 transition-colors"
+                          className="glass-badge text-orange-200 text-xs hover:bg-orange-500/20 hover:border-orange-400/40 transition-colors"
                         >
                           {tech}
                         </Badge>
@@ -199,7 +199,7 @@ export function Projects() {
                     href={project.githubLink}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center gap-2 text-cyan-300 hover:text-cyan-200 font-semibold text-sm hover:gap-3 transition-all group/link"
+                    className="inline-flex items-center gap-2 text-orange-300 hover:text-orange-200 font-semibold text-sm hover:gap-3 transition-all group/link"
                     whileHover={{ x: 5 }}
                   >
                     View Project
