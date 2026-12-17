@@ -26,13 +26,11 @@ const experiences: ExperienceItem[] = [
     subtitle: "Biometric Attendance Integration | Al Moammar Information Systems (MIS)",
     client: "Al Moammar Information Systems (MIS)",
     overview:
-      "Designed and delivered a production-grade REST API bridging a Suprema BioStar biometric attendance system with Microsoft SharePoint Online, enabling automated, real-time attendance data flow into a corporate collaboration platform.",
+      "Delivered a production REST API integrating a Suprema BioStar biometric system with SharePoint Online for automated, real-time attendance data flow.",
     contributions: [
-      "Built a Java Servlet REST API deployed on Apache Tomcat as middleware between BioStar and SharePoint Online",
-      "Resolved a multi-layer OAuth 2.0 / Azure AD authentication chain for secure token-based communication between all three systems",
-      "Integrated Microsoft Graph API to read and write attendance records in SharePoint Online lists",
-      "Implemented paginated and sortable attendance endpoints for easy consumption by front-end and reporting tools",
-      "Debugged and extended the integration, handling edge cases in biometric data formats and API responses",
+      "Built a Java Servlet REST API on Apache Tomcat as middleware between BioStar and SharePoint Online",
+      "Resolved a multi-layer OAuth 2.0 / Azure AD authentication chain across all three systems",
+      "Built paginated, sortable attendance endpoints using Microsoft Graph API to read and write SharePoint lists",
     ],
     techTags: [
       "Java",
@@ -42,11 +40,10 @@ const experiences: ExperienceItem[] = [
       "Azure AD",
       "Microsoft Graph API",
       "SharePoint Online",
-      "REST API",
     ],
     accentGradient: "from-purple-400 via-blue-400 to-cyan-400",
   },
-];
+]
 
 export function Experience() {
   return (
