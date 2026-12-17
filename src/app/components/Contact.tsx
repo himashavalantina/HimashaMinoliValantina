@@ -5,15 +5,12 @@ import { motion } from "motion/react";
 
 export function Contact() {
   return (
-    <section id="contact" className="py-24 px-6 bg-gradient-to-br from-slate-950 via-blue-950 to-slate-900 text-white relative overflow-hidden">
-      {/* Animated Background */}
-      <div className="absolute inset-0 opacity-20">
-        <div className="absolute top-10 left-10 w-96 h-96 bg-blue-500 rounded-full mix-blend-multiply filter blur-3xl animate-pulse"></div>
-        <div className="absolute bottom-10 right-10 w-96 h-96 bg-purple-500 rounded-full mix-blend-multiply filter blur-3xl animate-pulse" style={{ animationDelay: '1s' }}></div>
+    <section id="contact" className="py-24 px-6 text-white relative overflow-hidden">
+      {/* Local Contact Accent Orbs */}
+      <div className="absolute inset-0 opacity-30 pointer-events-none">
+        <div className="absolute top-10 left-10 w-96 h-96 bg-blue-500/40 rounded-full filter blur-3xl animate-pulse"></div>
+        <div className="absolute bottom-10 right-10 w-96 h-96 bg-purple-500/40 rounded-full filter blur-3xl animate-pulse" style={{ animationDelay: '1s' }}></div>
       </div>
-
-      {/* Grid Pattern */}
-      <div className="absolute inset-0 bg-[linear-gradient(rgba(255,255,255,.03)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,.03)_1px,transparent_1px)] bg-[size:72px_72px]"></div>
 
       <div className="max-w-6xl mx-auto relative z-10">
         <motion.div
@@ -67,7 +64,7 @@ export function Contact() {
               viewport={{ once: true }}
               transition={{ duration: 0.6, delay: contact.delay }}
             >
-              <Card className="p-8 bg-white/10 backdrop-blur-md border-white/20 hover:bg-white/15 hover:border-white/30 transition-all duration-500 group h-full">
+              <Card className="p-8 bg-transparent glass-panel glass-panel-hover text-white rounded-2xl group h-full">
                 <div className="flex flex-col items-center text-center">
                   <motion.div
                     whileHover={{ scale: 1.1, rotate: 5 }}
@@ -97,7 +94,7 @@ export function Contact() {
           transition={{ duration: 0.6, delay: 0.3 }}
           className="text-center"
         >
-          <Card className="p-10 bg-gradient-to-br from-white/10 to-white/5 backdrop-blur-md border-white/20 max-w-2xl mx-auto">
+          <Card className="p-10 bg-transparent glass-panel glass-panel-hover text-white rounded-3xl max-w-2xl mx-auto">
             <p className="text-slate-200 mb-6 text-lg leading-relaxed">
               Feel free to reach out for <span className="text-blue-400 font-semibold">internships</span>, 
               <span className="text-purple-400 font-semibold"> collaborations</span>, or just to 

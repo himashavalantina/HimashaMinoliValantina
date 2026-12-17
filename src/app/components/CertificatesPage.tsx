@@ -200,33 +200,40 @@ export function CertificatesPage() {
 
 
   return (
-    <div className="min-h-screen bg-gradient-to-b from-slate-50 via-white to-blue-50">
+    <div className="relative min-h-screen bg-slate-950 text-white selection:bg-cyan-500/30 selection:text-cyan-100">
+      {/* Fixed ambient glassmorphism backdrop */}
+      <div className="fixed inset-0 pointer-events-none overflow-hidden z-0">
+        <div className="absolute -top-32 -left-24 w-[32rem] h-[32rem] bg-blue-600/25 rounded-full blur-3xl animate-pulse" />
+        <div className="absolute top-1/4 -right-24 w-[30rem] h-[30rem] bg-purple-600/20 rounded-full blur-3xl animate-pulse" style={{ animationDelay: "1.2s" }} />
+        <div className="absolute top-2/3 left-1/4 w-[28rem] h-[28rem] bg-cyan-500/20 rounded-full blur-3xl animate-pulse" style={{ animationDelay: "2.4s" }} />
+        <div className="absolute -bottom-32 right-1/4 w-[32rem] h-[32rem] bg-indigo-600/25 rounded-full blur-3xl animate-pulse" style={{ animationDelay: "1.8s" }} />
+        <div className="absolute inset-0 bg-[linear-gradient(rgba(255,255,255,0.03)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,0.03)_1px,transparent_1px)] bg-[size:72px_72px]" />
+      </div>
+
       {/* Navigation Header */}
-      <div className="sticky top-0 z-50 bg-white/80 backdrop-blur-sm border-b border-slate-200">
+      <div className="sticky top-0 z-50 bg-slate-950/45 backdrop-blur-xl border-b border-white/15 shadow-[0_8px_32px_rgba(2,6,23,0.4)]">
         <div className="max-w-7xl mx-auto px-6 py-4">
           <div className="flex items-center justify-between">
             <button
               onClick={() => navigate(-1)}
-              className="flex items-center gap-2 text-slate-600 hover:text-slate-900 transition-colors group"
+              className="flex items-center gap-2 text-slate-300 hover:text-white transition-colors group"
             >
               <ArrowLeft className="h-4 w-4 group-hover:-translate-x-1 transition-transform" />
               <span>Back to Portfolio</span>
             </button>
 
-            <div className="flex items-center gap-2">
-              <div className="bg-gradient-to-r from-yellow-500 to-orange-500 p-2 rounded-lg">
+            <div className="flex items-center gap-2.5">
+              <div className="bg-gradient-to-r from-yellow-500/80 to-orange-500/80 backdrop-blur-md border border-white/25 p-2 rounded-xl shadow-lg shadow-orange-500/20">
                 <Award className="h-5 w-5 text-white" />
               </div>
-              <span className="font-semibold text-slate-900">Certificates & Achievements</span>
+              <span className="font-semibold text-white">Certificates & Achievements</span>
             </div>
           </div>
         </div>
       </div>
 
       {/* Hero Section */}
-      <div className="relative overflow-hidden">
-        <div className="absolute top-0 left-0 w-full h-64 bg-gradient-to-b from-blue-500/10 to-transparent"></div>
-
+      <div className="relative overflow-hidden z-10">
         <div className="max-w-7xl mx-auto px-6 py-12 relative z-10">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -234,27 +241,27 @@ export function CertificatesPage() {
             transition={{ duration: 0.6 }}
             className="text-center mb-16"
           >
-            <h1 className="text-3xl md:text-5xl font-bold bg-gradient-to-r from-slate-900 via-blue-900 to-slate-900 bg-clip-text text-transparent mb-4">
+            <h1 className="text-3xl md:text-5xl font-bold bg-gradient-to-r from-white via-blue-100 to-cyan-200 bg-clip-text text-transparent mb-4">
               Professional Certifications & Achievements
             </h1>
-            <p className="text-lg text-slate-600 max-w-3xl mx-auto mb-8">
+            <p className="text-lg text-slate-300 max-w-3xl mx-auto mb-8">
               Verified credentials, competition achievements, and recognitions that demonstrate technical expertise,
               problem-solving abilities, and commitment to continuous learning in software development and AI/ML.
             </p>
 
-            <div className="flex flex-wrap justify-center gap-4 mb-8">
+            <div className="flex flex-wrap justify-center gap-3 mb-8">
               {categories.map((category) => (
                 <Badge
                   key={category}
                   variant="outline"
-                  className="px-4 py-1.5 text-sm border-blue-200 text-blue-700 hover:bg-blue-50 transition-colors"
+                  className="glass-badge px-4 py-1.5 text-sm text-cyan-200 hover:bg-blue-500/20 hover:border-cyan-400/50 transition-colors"
                 >
                   {category}
                 </Badge>
               ))}
             </div>
 
-            <div className="h-1 w-32 bg-gradient-to-r from-yellow-500 via-orange-500 to-yellow-500 mx-auto rounded-full"></div>
+            <div className="h-1 w-32 bg-gradient-to-r from-yellow-400 via-orange-400 to-yellow-400 mx-auto rounded-full"></div>
           </motion.div>
 
 
@@ -267,19 +274,19 @@ export function CertificatesPage() {
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.5, delay: index * 0.1 }}
               >
-                <Card className="overflow-hidden border-0 bg-white shadow-xl hover:shadow-2xl transition-all duration-500 group h-full flex flex-col">
+                <Card className="overflow-hidden bg-transparent glass-panel glass-panel-hover text-white rounded-2xl group h-full flex flex-col">
                   {/* Certificate Header */}
-                  <div className={`relative h-48 overflow-hidden bg-gradient-to-br ${cert.color} p-4 md:p-6`}>
-                    <div className="absolute inset-0 bg-black/10"></div>
+                  <div className={`relative h-48 overflow-hidden bg-gradient-to-br ${cert.color} opacity-90 p-4 md:p-6 border-b border-white/15`}>
+                    <div className="absolute inset-0 bg-slate-950/20"></div>
                     <div className="absolute top-4 right-4">
-                      <Badge className="bg-white/20 backdrop-blur-sm text-white border-0">
+                      <Badge className="bg-white/20 backdrop-blur-md text-white border border-white/20">
                         {cert.category}
                       </Badge>
                     </div>
 
                     <div className="relative z-10 h-full flex flex-col justify-end">
                       <div className="flex items-center gap-3 mb-4">
-                        <div className="bg-white/20 p-2 rounded-lg backdrop-blur-sm">
+                        <div className="bg-white/20 p-2 rounded-lg backdrop-blur-md border border-white/25">
                           {cert.icon}
                         </div>
                         <h3 className="text-xl font-bold text-white leading-tight">
@@ -301,14 +308,14 @@ export function CertificatesPage() {
                   <div className="p-6 flex-1 flex flex-col">
                     {/* Issuer & Credential ID */}
                     <div className="mb-4">
-                      <div className="text-xs text-slate-500 mb-1">Issued by</div>
-                      <div className="text-sm font-medium text-slate-800 leading-relaxed">
+                      <div className="text-xs text-slate-400 mb-1">Issued by</div>
+                      <div className="text-sm font-medium text-slate-100 leading-relaxed">
                         {cert.issuer}
                       </div>
                       {cert.credentialId && (
                         <div className="mt-2">
-                          <div className="text-xs text-slate-500 mb-1">Credential ID</div>
-                          <div className="text-xs font-mono text-slate-600 bg-slate-50 p-1 rounded">
+                          <div className="text-xs text-slate-400 mb-1">Credential ID</div>
+                          <div className="text-xs font-mono text-cyan-200 glass-subcard px-2 py-1 rounded-md inline-block">
                             {cert.credentialId}
                           </div>
                         </div>
@@ -316,22 +323,22 @@ export function CertificatesPage() {
                     </div>
 
                     {/* Description */}
-                    <p className="text-sm text-slate-600 leading-relaxed mb-6 flex-1">
+                    <p className="text-sm text-slate-300 leading-relaxed mb-6 flex-1">
                       {cert.description}
                     </p>
 
                     {/* Key Achievements */}
                     {cert.achievements && (
                       <div className="mb-6">
-                        <div className="text-xs font-semibold text-slate-700 mb-3 flex items-center gap-2">
+                        <div className="text-xs font-semibold text-slate-200 mb-3 flex items-center gap-2">
                           <div className="h-2 w-2 rounded-full bg-gradient-to-r from-yellow-400 to-orange-400"></div>
                           Key Competencies:
                         </div>
                         <div className="space-y-2">
                           {cert.achievements.map((achievement, idx) => (
                             <div key={idx} className="flex items-start gap-2">
-                              <div className="h-1.5 w-1.5 rounded-full bg-gradient-to-r from-yellow-400 to-orange-400 mt-1.5"></div>
-                              <span className="text-xs text-slate-600">{achievement}</span>
+                              <div className="h-1.5 w-1.5 rounded-full bg-gradient-to-r from-yellow-400 to-orange-400 mt-1.5 shrink-0"></div>
+                              <span className="text-xs text-slate-300">{achievement}</span>
                             </div>
                           ))}
                         </div>
@@ -339,12 +346,12 @@ export function CertificatesPage() {
                     )}
 
                     {/* Action Buttons */}
-                    <div className="pt-4 border-t border-slate-100">
+                    <div className="pt-4 border-t border-white/10">
                       <Button
                         onClick={() => window.open(cert.image, '_blank')}
-                        className="w-full bg-gradient-to-r from-slate-100 to-slate-50 hover:from-slate-200 hover:to-slate-100 text-slate-700 border border-slate-200 hover:border-slate-300 transition-all group/btn"
+                        className="w-full glass-subcard hover:bg-white/15 hover:border-cyan-400/50 text-white transition-all group/btn"
                       >
-                        <ExternalLink className="h-4 w-4 mr-2 group-hover/btn:translate-x-1 transition-transform" />
+                        <ExternalLink className="h-4 w-4 mr-2 text-cyan-300 group-hover/btn:translate-x-1 transition-transform" />
                         View Certificate
                       </Button>
                     </div>
@@ -361,27 +368,27 @@ export function CertificatesPage() {
             transition={{ duration: 0.6, delay: 0.5 }}
             className="mb-12"
           >
-            <Card className="p-8 border-0 bg-gradient-to-br from-white to-blue-50 shadow-lg">
-              <div className="flex items-start gap-4">
-                <div className="bg-gradient-to-r from-blue-500 to-cyan-500 p-3 rounded-xl shadow-lg">
+            <Card className="p-8 bg-transparent glass-panel glass-panel-hover text-white rounded-3xl">
+              <div className="flex flex-col sm:flex-row items-start gap-4">
+                <div className="bg-gradient-to-r from-blue-500/80 to-cyan-500/80 backdrop-blur-md border border-white/25 p-3 rounded-xl shadow-lg shrink-0">
                   <Lightbulb className="h-8 w-8 text-white" />
                 </div>
                 <div>
-                  <h3 className="text-xl font-bold text-slate-900 mb-3">Professional Development Journey</h3>
-                  <p className="text-slate-600 mb-4">
+                  <h3 className="text-xl font-bold text-white mb-3">Professional Development Journey</h3>
+                  <p className="text-slate-300 mb-4">
                     This collection of certifications and achievements represents a dedicated journey in technology
                     education and professional growth. From AI/ML engineering certifications to competitive programming
                     achievements and hackathon participation, each credential reflects commitment to mastering cutting-edge
                     technologies and applying them to solve real-world problems.
                   </p>
                   <div className="flex flex-wrap gap-2">
-                    <Badge className="bg-gradient-to-r from-blue-100 to-cyan-100 text-blue-700 border-blue-200">
+                    <Badge className="glass-badge text-cyan-200">
                       {totalCertificates} Achievements
                     </Badge>
-                    <Badge className="bg-gradient-to-r from-purple-100 to-pink-100 text-purple-700 border-purple-200">
+                    <Badge className="glass-badge text-purple-200">
                       {totalCategories} Skill Domains
                     </Badge>
-                    <Badge className="bg-gradient-to-r from-green-100 to-emerald-100 text-green-700 border-green-200">
+                    <Badge className="glass-badge text-emerald-200">
                       Ongoing Learning
                     </Badge>
                   </div>
@@ -394,7 +401,7 @@ export function CertificatesPage() {
           <Button
             onClick={() => navigate('/')}
             variant="outline"
-            className="border-slate-600 text-slate-300 hover:bg-slate-800 hover:text-white"
+            className="glass-subcard text-slate-200 hover:bg-white/15 hover:text-white hover:border-cyan-400/50"
           >
             Back to Home
           </Button>
@@ -404,7 +411,7 @@ export function CertificatesPage() {
       {/* Floating Action Button */}
       <button
         onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
-        className="fixed bottom-8 right-8 bg-gradient-to-r from-blue-600 to-cyan-600 text-white p-3 rounded-full shadow-lg hover:shadow-xl transition-all hover:scale-110 z-50"
+        className="fixed bottom-8 right-8 bg-gradient-to-r from-blue-600/90 to-cyan-600/90 backdrop-blur-md border border-white/25 text-white p-3 rounded-full shadow-lg hover:shadow-cyan-500/30 transition-all hover:scale-110 z-50"
       >
         <ArrowLeft className="h-5 w-5 rotate-90" />
       </button>

@@ -77,9 +77,9 @@ const skills: Skill[] = [
 
 export function Skills() {
   return (
-    <section id="skills" className="py-24 px-6 bg-gradient-to-b from-slate-300 to-white relative overflow-hidden">
+    <section id="skills" className="py-24 px-6 relative overflow-hidden">
       {/* Background decoration */}
-      <div className="absolute bottom-0 left-0 w-96 h-96 bg-purple-100 rounded-full filter blur-3xl opacity-30"></div>
+      <div className="absolute bottom-0 left-0 w-96 h-96 bg-purple-500/20 rounded-full filter blur-3xl pointer-events-none"></div>
 
       <div className="max-w-6xl mx-auto relative z-10">
         <motion.div
@@ -89,14 +89,14 @@ export function Skills() {
           transition={{ duration: 0.6 }}
         >
           <div className="flex items-center gap-3 mb-4">
-            <div className="bg-gradient-to-r from-blue-600 to-cyan-600 p-2 rounded-lg">
+            <div className="bg-gradient-to-r from-blue-500/80 to-cyan-500/80 backdrop-blur-md border border-white/25 p-2.5 rounded-xl shadow-lg shadow-blue-500/20">
               <Code2 className="h-6 w-6 text-white" />
             </div>
-            <h2 className="text-5xl bg-gradient-to-r from-slate-900 to-slate-700 bg-clip-text text-transparent">
+            <h2 className="text-4xl md:text-5xl font-bold bg-gradient-to-r from-white via-blue-100 to-cyan-200 bg-clip-text text-transparent">
               Technical Skills
             </h2>
           </div>
-          <div className="h-1 w-24 bg-gradient-to-r from-blue-600 to-cyan-600 mb-12 rounded-full"></div>
+          <div className="h-1 w-24 bg-gradient-to-r from-blue-400 to-cyan-400 mb-12 rounded-full"></div>
         </motion.div>
 
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
@@ -108,14 +108,14 @@ export function Skills() {
               viewport={{ once: true }}
               transition={{ duration: 0.5, delay: index * 0.1 }}
             >
-              <Card className="p-6 h-full hover:shadow-2xl transition-all duration-500 border-0 bg-white/80 backdrop-blur-sm group relative overflow-hidden">
-                <div className="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-blue-500 via-purple-500 to-cyan-500 transform scale-x-0 group-hover:scale-x-100 transition-transform duration-500"></div>
-                <div className="absolute -top-20 -right-20 w-40 h-40 bg-gradient-to-br from-blue-100 to-purple-100 rounded-full opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+              <Card className="p-6 h-full bg-transparent glass-panel glass-panel-hover text-white rounded-2xl group relative overflow-hidden">
+                <div className="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-blue-400 via-purple-400 to-cyan-400 transform scale-x-0 group-hover:scale-x-100 transition-transform duration-500"></div>
+                <div className="absolute -top-20 -right-20 w-40 h-40 bg-gradient-to-br from-blue-500/20 to-purple-500/20 rounded-full blur-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
 
                 <div className="relative z-10">
                   <div className="flex items-center gap-2 mb-4">
-                    <Star className="h-5 w-5 text-blue-600" />
-                    <h3 className="text-xl text-transparent bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text">
+                    <Star className="h-5 w-5 text-cyan-300" />
+                    <h3 className="text-xl font-semibold text-transparent bg-gradient-to-r from-blue-200 to-cyan-200 bg-clip-text">
                       {skillCategory.category}
                     </h3>
                   </div>
@@ -128,11 +128,11 @@ export function Skills() {
                       >
                         <Badge
                           variant="secondary"
-                          className="bg-gradient-to-r from-blue-50 to-cyan-50 text-blue-800 hover:from-blue-100 hover:to-cyan-100 px-3 py-1.5 text-sm border border-blue-200 transition-all duration-300 cursor-default"
+                          className="glass-badge text-slate-100 hover:bg-blue-500/25 hover:border-cyan-400/50 px-3 py-1.5 text-sm transition-all duration-300 cursor-default"
                         >
                           {skill.name}
                           {skill.level && (
-                            <span className="ml-1 text-xs opacity-75">• {skill.level}</span>
+                            <span className="ml-1 text-xs text-cyan-200/85">• {skill.level}</span>
                           )}
                         </Badge>
                       </motion.div>

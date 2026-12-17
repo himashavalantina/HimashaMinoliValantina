@@ -28,7 +28,7 @@ export function Navigation() {
       initial={{ y: -100 }}
       animate={{ y: 0 }}
       transition={{ duration: 0.6 }}
-      className="fixed top-0 left-0 right-0 bg-slate-900/95 backdrop-blur-md z-50 border-b border-white/10 shadow-lg"
+      className="fixed top-0 left-0 right-0 bg-slate-950/45 backdrop-blur-xl z-50 border-b border-white/15 shadow-[0_8px_32px_rgba(2,6,23,0.4)]"
     >
       <div className="max-w-6xl mx-auto px-6 py-4">
         <div className="flex items-center justify-between">
@@ -62,7 +62,7 @@ export function Navigation() {
           {/* Mobile Menu Button */}
           <motion.button
             onClick={() => setIsOpen(!isOpen)}
-            className="md:hidden text-white bg-white/10 p-2 rounded-lg hover:bg-white/20 transition-colors"
+            className="md:hidden text-white glass-subcard p-2 rounded-xl hover:bg-white/15 transition-colors"
             whileTap={{ scale: 0.95 }}
           >
             {isOpen ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
@@ -79,7 +79,7 @@ export function Navigation() {
               transition={{ duration: 0.3 }}
               className="md:hidden overflow-hidden"
             >
-              <div className="mt-4 pb-4 space-y-3 bg-white/5 rounded-lg p-4 backdrop-blur-sm">
+              <div className="mt-4 pb-4 space-y-2 glass-panel rounded-2xl p-4">
                 {navItems.map((item, index) => (
                   <motion.button
                     key={item.href}

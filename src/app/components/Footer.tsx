@@ -3,7 +3,7 @@ import { motion } from "motion/react";
 
 export function Footer() {
   return (
-    <footer className="bg-slate-950 text-slate-400 py-12 px-6 border-t border-slate-800">
+    <footer className="bg-slate-950/50 backdrop-blur-xl text-slate-300 py-12 px-6 border-t border-white/15">
       <div className="max-w-6xl mx-auto">
         <motion.div
           initial={{ opacity: 0 }}

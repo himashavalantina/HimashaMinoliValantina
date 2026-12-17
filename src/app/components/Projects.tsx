@@ -101,9 +101,9 @@ const projects: Project[] = [
 
 export function Projects() {
   return (
-    <section id="projects" className="py-24 px-6 bg-gradient-to-b from-white to-slate-50 relative overflow-hidden">
+    <section id="projects" className="py-24 px-6 relative overflow-hidden">
       {/* Background decoration */}
-      <div className="absolute top-0 right-0 w-96 h-96 bg-cyan-100 rounded-full filter blur-3xl opacity-30"></div>
+      <div className="absolute top-0 right-0 w-96 h-96 bg-cyan-500/20 rounded-full filter blur-3xl pointer-events-none"></div>
 
       <div className="max-w-7xl mx-auto relative z-10">
         <motion.div
@@ -113,14 +113,14 @@ export function Projects() {
           transition={{ duration: 0.6 }}
         >
           <div className="flex items-center gap-3 mb-4">
-            <div className="bg-gradient-to-r from-blue-600 to-cyan-600 p-2 rounded-lg">
+            <div className="bg-gradient-to-r from-blue-500/80 to-cyan-500/80 backdrop-blur-md border border-white/25 p-2.5 rounded-xl shadow-lg shadow-blue-500/20">
               <FolderGit2 className="h-6 w-6 text-white" />
             </div>
-            <h2 className="text-5xl bg-gradient-to-r from-slate-900 to-slate-700 bg-clip-text text-transparent">
+            <h2 className="text-4xl md:text-5xl font-bold bg-gradient-to-r from-white via-blue-100 to-cyan-200 bg-clip-text text-transparent">
               Featured Projects
             </h2>
           </div>
-          <div className="h-1 w-24 bg-gradient-to-r from-blue-600 to-cyan-600 mb-12 rounded-full"></div>
+          <div className="h-1 w-24 bg-gradient-to-r from-blue-400 to-cyan-400 mb-12 rounded-full"></div>
         </motion.div>
 
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
@@ -132,9 +132,9 @@ export function Projects() {
               viewport={{ once: true }}
               transition={{ duration: 0.6, delay: index * 0.1 }}
             >
-              <Card className="overflow-hidden border-0 bg-white shadow-lg hover:shadow-2xl transition-all duration-500 group h-full flex flex-col">
+              <Card className="overflow-hidden bg-transparent glass-panel glass-panel-hover text-white rounded-2xl group h-full flex flex-col">
                 {/* Project Image */}
-                <div className="relative h-64 overflow-hidden bg-slate-900">
+                <div className="relative h-64 overflow-hidden bg-slate-900/70 border-b border-white/10">
                   {typeof project.image === 'string' && (project.image.endsWith('.mp4') || project.image.includes('.mp4')) ? (
                     <video
                       src={project.image}
@@ -164,13 +164,13 @@ export function Projects() {
 
                 {/* Project Details */}
                 <div className="p-6 flex-1 flex flex-col">
-                  <p className="text-slate-600 text-sm leading-relaxed mb-4 flex-1">
+                  <p className="text-slate-200/90 text-sm leading-relaxed mb-4 flex-1">
                     {project.description}
                   </p>
 
                   {/* Tech Stack */}
                   <div className="mb-4">
-                    <p className="text-xs font-semibold text-slate-500 uppercase tracking-wide mb-2">
+                    <p className="text-xs font-semibold text-slate-400 uppercase tracking-wide mb-2">
                       Tech Stack
                     </p>
                     <div className="flex flex-wrap gap-2">
@@ -178,7 +178,7 @@ export function Projects() {
                         <Badge
                           key={tech}
                           variant="secondary"
-                          className="bg-red-50 text-red-600 border border-red-200 text-xs hover:bg-red-100 transition-colors"
+                          className="glass-badge text-cyan-200 text-xs hover:bg-cyan-500/20 hover:border-cyan-400/40 transition-colors"
                         >
                           {tech}
                         </Badge>
@@ -186,7 +186,7 @@ export function Projects() {
                       {project.technologies.length > 3 && (
                         <Badge
                           variant="secondary"
-                          className="bg-slate-100 text-slate-600 border border-slate-200 text-xs"
+                          className="glass-badge text-slate-300 text-xs"
                         >
                           +{project.technologies.length - 3}
                         </Badge>
@@ -199,7 +199,7 @@ export function Projects() {
                     href={project.githubLink}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center gap-2 text-red-600 font-semibold text-sm hover:gap-3 transition-all group/link"
+                    className="inline-flex items-center gap-2 text-cyan-300 hover:text-cyan-200 font-semibold text-sm hover:gap-3 transition-all group/link"
                     whileHover={{ x: 5 }}
                   >
                     View Project
